@@ -1,174 +1,93 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AI Technology Solutions - Specializing in private model training, LLM customization, prompt optimization, and more.">
-    <title>LadeBuid</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LadeBuid — AI Native, by design</title>
+<meta name="description" content="LadeBuid builds AI-native products: persistent agents with real responsibility, closed feedback loops, and humans focused on direction and taste. Works: Podrecast and Jerry's works library.">
+<style>
+  :root{--bg:#0f1115;--card:#181b22;--border:#2a2f3a;--text:#e6e9f0;--dim:#8b93a5;--accent:#5b9dff}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+  a{color:var(--accent);text-decoration:none} .wrap{max-width:960px;margin:0 auto;padding:28px 20px 80px}
+  header{display:flex;justify-content:space-between;align-items:center} .logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800} .logo img{height:32px} .logo span{color:var(--accent)}
+  nav a{margin-left:18px;color:var(--dim);font-size:14px} nav a:hover{color:var(--text)}
+  .hero{padding:72px 0 48px} .kicker{color:var(--accent);font-size:13px;letter-spacing:.12em;font-weight:700}
+  h1{font-size:44px;line-height:1.25;margin:16px 0} h1 .en{display:block;font-size:22px;color:var(--dim);font-weight:600;margin-top:10px}
+  .lede{color:var(--dim);font-size:18px;max-width:680px}
+  .cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{background:var(--accent);color:#fff;padding:12px 22px;border-radius:10px;font-weight:700}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
+  h2{font-size:24px;margin:56px 0 8px} h2 .en{display:block;font-size:14px;color:var(--dim);font-weight:500}
+  .sub{color:var(--dim)} .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:17px} .card p{margin:0;color:var(--dim);font-size:14px}
+  .proof{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;margin-top:18px}
+  .proof p{color:var(--dim)}
+  footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--border);color:var(--dim);font-size:13px}
+  @media(max-width:640px){h1{font-size:32px}.grid{grid-template-columns:1fr}.hero{padding:44px 0 32px}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <div class="logo">
-                <img src="images/ladebuid-logo.svg" alt="LadeBuid Logo" class="logo-img">
-                <div class="logo-text">
-                    <h1>LadeBuid</h1>
-                    <p class="tagline">Advanced AI Technology Services</p>
-                    <p class="tagline-zh">先进人工智能技术服务</p>
-                </div>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#services" data-en="Services" data-zh="服务">Services</a></li>
-                    <li><a href="#about" data-en="About" data-zh="关于我们">About</a></li>
-                    <li><a href="#contact" data-en="Contact" data-zh="联系我们">Contact</a></li>
-                    <li><a href="https://blog.ladebuid.com" target="_blank" data-en="Blog" data-zh="博客">Blog</a></li>
-                    <li><button id="language-toggle" aria-label="Toggle Language">EN | 中文</button></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<div class="wrap">
+  <header>
+    <div class="logo"><img src="images/ladebuid-logo.svg" alt="LadeBuid">Lade<span>Buid</span></div>
+    <nav><a href="#method">方法</a><a href="#work">作品</a><a href="https://pod.ladebuid.com/">Podrecast</a><a href="https://p.ladebuid.com/">作品库</a><a href="#contact">联系</a></nav>
+  </header>
 
-    <section class="hero">
-        <div class="container">
-            <h2 class="en">Transforming Businesses with AI Technology</h2>
-            <h2 class="zh">用人工智能技术改变企业</h2>
-            <p class="en">Customized AI solutions to enhance your business capabilities</p>
-            <p class="zh">定制化人工智能解决方案，提升您的业务能力</p>
-        </div>
-    </section>
+  <section class="hero">
+    <div class="kicker">AI NATIVE, BY DESIGN</div>
+    <h1>不做 AI 辅助，做 AI 原生。
+      <span class="en">Not AI-assisted. AI-native.</span>
+    </h1>
+    <p class="lede">很多团队是给旧流程加一个 AI 工具。我们反过来：让 Agent 长期拥有工作、直接看到真实反馈、持续交付；人退到方向、品味和取舍上。这才是 AI-native 的区别。</p>
+    <div class="cta">
+      <a class="btn" href="https://pod.ladebuid.com/">试用 Podrecast →</a>
+      <a class="btn ghost" href="https://p.ladebuid.com/">看作品库 →</a>
+      <a class="btn ghost" href="#method">先看我们的方法</a>
+    </div>
+  </section>
 
-    <section id="services" class="services">
-        <div class="container">
-            <h2 class="section-title en">Our Services</h2>
-            <h2 class="section-title zh">我们的服务</h2>
-            
-            <div class="services-grid">
-                <div class="service-card">
-                    <i class="fas fa-brain"></i>
-                    <h3 class="en">Private Model Training</h3>
-                    <h3 class="zh">私有模型训练</h3>
-                    <p class="en">Custom AI models trained on your proprietary data with complete privacy and security.</p>
-                    <p class="zh">在您的专有数据上训练的自定义AI模型，确保完全的隐私和安全。</p>
-                </div>
-                
-                <div class="service-card">
-                    <i class="fas fa-code-branch"></i>
-                    <h3 class="en">Open-source LLM Customization</h3>
-                    <h3 class="zh">开源LLM定制化</h3>
-                    <p class="en">Adapt and fine-tune open-source language models to meet your specific business needs.</p>
-                    <p class="zh">调整和微调开源语言模型，以满足您的特定业务需求。</p>
-                </div>
-                
-                <div class="service-card">
-                    <i class="fas fa-magic"></i>
-                    <h3 class="en">Prompt Optimization</h3>
-                    <h3 class="zh">提示词优化</h3>
-                    <p class="en">Expert engineering of prompts to maximize the effectiveness of your AI interactions.</p>
-                    <p class="zh">专业的提示词工程，最大化您的AI交互效果。</p>
-                </div>
-                
-                <div class="service-card">
-                    <i class="fas fa-headset"></i>
-                    <h3 class="en">Local Customer Service Systems</h3>
-                    <h3 class="zh">本地客户服务系统</h3>
-                    <p class="en">Implement AI-powered customer service solutions that run locally on your infrastructure.</p>
-                    <p class="zh">在您的基础设施上本地运行的AI驱动客户服务解决方案。</p>
-                </div>
-                
-                <div class="service-card">
-                    <i class="fas fa-server"></i>
-                    <h3 class="en">Website Hosting</h3>
-                    <h3 class="zh">网站托管</h3>
-                    <p class="en">Reliable and secure hosting solutions optimized for AI-integrated applications.</p>
-                    <p class="zh">为AI集成应用程序优化的可靠安全的托管解决方案。</p>
-                </div>
-                
-                <div class="service-card">
-                    <i class="fas fa-cloud"></i>
-                    <h3 class="en">Cloud Computing & Big Data Support</h3>
-                    <h3 class="zh">云计算和大数据技术支持</h3>
-                    <p class="en">Technical expertise for managing and analyzing large datasets in cloud environments.</p>
-                    <p class="zh">在云环境中管理和分析大型数据集的技术专长。</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="method">
+    <h2>我们相信的 AI-native 做法 <span class="en">How we build</span></h2>
+    <p class="sub">三条原则，来自真实项目的复盘，不是口号。每一款产品都按这三条检查。</p>
+    <div class="grid">
+      <div class="card">
+        <h3>1. 持续责任</h3>
+        <p>Agent 不是临时叫一次的助手，而是一个长期岗位：有明确职责、记忆和产出记录。</p>
+      </div>
+      <div class="card">
+        <h3>2. 闭环反馈</h3>
+        <p>Agent 直接看到日志、报错和用户反馈，发现问题、修复、验证，不需要人当传话筒。</p>
+      </div>
+      <div class="card">
+        <h3>3. 人做方向</h3>
+        <p>人负责品味、取舍和野心：该做什么、不做什么、什么时候删掉已经过时的东西。</p>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:16px">我们不做的事：一次性 prompt 外包、批量生成内容、把 AI 贴在一个没改过的旧流程上。</p>
+  </section>
 
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title en">About Us</h2>
-            <h2 class="section-title zh">关于我们</h2>
-            <div class="about-content">
-                <p class="en">LadeBuid is a leading provider of AI technology services, helping businesses leverage the power of artificial intelligence to drive innovation and efficiency. Our team of experts combines deep technical knowledge with business acumen to deliver solutions that create real value.</p>
-                <p class="zh">LadeBuid 是人工智能技术服务的领先提供商，帮助企业利用人工智能的力量推动创新和提高效率。我们的专家团队将深厚的技术知识与商业敏锐度相结合，提供创造真正价值的解决方案。</p>
-            </div>
-        </div>
-    </section>
+  <section id="work">
+    <h2>作品 <span class="en">Work</span></h2>
+    <div class="proof">
+      <h3 style="margin-top:0">Podrecast — 外文播客，中文重铸</h3>
+      <p>把一档外文播客原封不动地转成中文播客：去广告、保留角色、语义忠实、不做摘要式改写。这是我们用 AI-native 方法做的第一个公开产品，也是我们方法的试验田。</p>
+      <p><a href="https://pod.ladebuid.com/">打开 Podrecast →</a></p>
+    </div>
+    <div class="proof">
+      <h3 style="margin-top:0">作品库 — 做产品，做价值投资</h3>
+      <p>只收做产品和做价值投资两条线上，愿意署名、会反复回看的东西。包括想法初筛、抱怨挖掘机等工具，以及行业梳理笔记。</p>
+      <p><a href="https://p.ladebuid.com/">打开作品库 →</a></p>
+    </div>
+  </section>
 
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title en">Contact Us</h2>
-            <h2 class="section-title zh">联系我们</h2>
-            <div class="contact-form">
-                <form id="email-form">
-                    <div class="form-group">
-                        <label for="name" class="en">Name</label>
-                        <label for="name" class="zh">姓名</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email" class="en">Email</label>
-                        <label for="email" class="zh">电子邮件</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message" class="en">Message</label>
-                        <label for="message" class="zh">留言</label>
-                        <textarea id="message" name="message" rows="4"></textarea>
-                    </div>
-                    <button type="submit" class="en">Subscribe to Updates</button>
-                    <button type="submit" class="zh">订阅更新</button>
-                </form>
-                <div id="form-success" class="hidden">
-                    <p class="en">Thank you for your interest! We'll be in touch soon.</p>
-                    <p class="zh">感谢您的关注！我们将很快与您联系。</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section id="contact">
+    <h2>联系我们 <span class="en">Contact</span></h2>
+    <p class="sub">如果你也在做 AI-native 的产品，或者想聊一个具体的产品方向，欢迎联系。<br>
+    <a href="mailto:info@ladebuid.com">info@ladebuid.com</a></p>
+  </section>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h3>LadeBuid</h3>
-                </div>
-                <div class="footer-links">
-                    <h4 class="en">Quick Links</h4>
-                    <h4 class="zh">快速链接</h4>
-                    <ul>
-                        <li><a href="#services" class="en">Services</a><a href="#services" class="zh">服务</a></li>
-                        <li><a href="#about" class="en">About</a><a href="#about" class="zh">关于我们</a></li>
-                        <li><a href="#contact" class="en">Contact</a><a href="#contact" class="zh">联系我们</a></li>
-                        <li><a href="https://blog.ladebuid.com" target="_blank" class="en">Blog</a><a href="https://blog.ladebuid.com" target="_blank" class="zh">博客</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h4 class="en">Contact Info</h4>
-                    <h4 class="zh">联系信息</h4>
-                    <p><i class="fas fa-envelope"></i> info@ladebuid.com</p>
-                </div>
-            </div>
-            <div class="copyright">
-                <p class="en">&copy; 2025 LadeBuid. All rights reserved.</p>
-                <p class="zh">&copy; 2025 LadeBuid. 保留所有权利。</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+  <footer>© LadeBuid · AI-native products, built in the open, one loop at a time.</footer>
+</div>
 </body>
 </html>
